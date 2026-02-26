@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funciones</title>
+</head>
+<body>
+    <h1>Funciones</h1>
+    <div id="resultado"></div>
+    <script>
+        function esPar(numero){
+            if (numero % 2 === 0) { //el residuo es exactamente 0 al dividir entre 2
+                return "El numero es Par"
+            } else {
+                return "El numero es Impar"
+            }
+        }
+
+            
+            const factorial = function(numero) {
+            let resultado = 1;
+            for (let i = 1; i <= numero; i++) {
+                resultado = resultado *i;
+            }
+            return "Factorial  de  " + numero + "es " + resultado;
+        }
+
+        //arrow
+        const cuadrado = (numero) => numero * numero;
+
+        //comparacion
+        function cuadradoTrad(n) {
+            return n * n;       
+         }
+         const cuadradoAnon = function(n){
+            return n * n;
+         }
+        const cuadradoArrow = (n) => n * n;
+        const arrow = (n) => n * 2;
+
+        const anonima = function(n) {
+            return arrow(n) + 3;
+        };
+
+        function tradicional(n) {
+            return anonima(n) + 5;
+        }
+        let texto = "";
+
+        texto += esPar(4);
+        texto += factorial(5);
+        texto += "Ej3: El cuadrado de 6 es " + cuadrado(6) + "<br>";
+        texto += "Ej4 Tradicional (4): " + cuadradoTrad(4) + "<br>";
+        texto += "Ej4 Anónima (4): " + cuadradoAnon(4) + "<br>";
+        texto += "Ej4 Arrow (4): " + cuadradoArrow(4) + "<br>";
+        texto += "Ej5 Resultado final (4): " + tradicional(4);
+
+        document.getElementById("resultado").innerHTML = texto;
+    
+
+
+        
+     
+
+    </script>
+</body>
+</html>
